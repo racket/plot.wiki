@@ -5,6 +5,7 @@ Completing these items does not imply that your changes will be accepted, this d
 Here is the list, the sections below explain each point in more detail:
 
 * Did you explain the reason for your changes?
+* Did you consider both 2D and 3D plots?
 * Did you add implementation comments?
 * Does the build pass?
 * Have you documented all API changes?
@@ -23,6 +24,10 @@ While it might seem obvious to you, it is not always clear to everyone why some 
 * **what the changes do?** -- consider adding a picture illustrating the use of the new or updated features
 * **why they needed?** -- don't assume this is obvious to everyone,
 * **what, if any alternatives exist?** -- sometimes the same result can be achieved in a different way
+
+### Did you consider both 2D and 3D plots?
+
+The plot package supports both 2D and 3D plots and some features (for example various renderers) make sense to be added to both types of plots.
 
 ### Did you add implementation comments?
 
