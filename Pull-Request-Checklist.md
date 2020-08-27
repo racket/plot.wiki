@@ -35,14 +35,14 @@ All user visible functions and changes to user visible functions need to be docu
 
 ### Did you add history tags to the documentation changes?
 
-When new APIs are added or existing APIs are changed, the Scribble manual entry for them should contain a [history entry](https://docs.racket-lang.org/scribble/Version_History.html?#%28form._%28%28lib._scribble%2Fmanual..rkt%29._history%29%29), documenting the Racket version where the API was introduced and changed.
+When new APIs are added or existing APIs are changed, the Scribble manual entry for them should contain a [history entry](https://docs.racket-lang.org/scribble/Version_History.html?#%28form._%28%28lib._scribble%2Fmanual..rkt%29._history%29%29), documenting the Racket version where the API was introduced and changed.  Here is an example for an "added" and "changed" history entry:
 
 ```
 @history[#:added "7.8"]
 @history[#:changed "7.9" "Added support for pictures for #:label"]
 ```
 
-When adding history entries, use the next racket version as the version number (the plot package is shipped with Racket and its version will be meaningful to the users).  Keep the changed entries brief -- they are intended for the end users, the developers can already look at the git history of the project.
+When adding history entries, use the next racket version as the version number: the plot package is shipped with Racket and its version will be meaningful to the users.  Keep the changed entries brief, as they are intended for the end users and the developers can already look at the git history of the project.
 
 ### Did you add new parameters to the parameter-group? (if applicable)
 
