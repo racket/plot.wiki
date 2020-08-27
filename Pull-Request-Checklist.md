@@ -1,4 +1,10 @@
-Thanks for submitting a pull request for the Racket plot package.  The following is a list of items that need to be completed for the pull request to be merged in.  If you are unsure about one or more items in this list, submit your pull request anyway, and we will help you to bring the pull request in a shape that can be merged.
+# Pull Request Checklist
+
+Thanks for submitting a pull request for the Racket plot package.  This document lists some items that need to be completed for your pull request to be merged -- this will help us keep the code base maintainable.  If you are unsure about any item in this list, submit your pull request anyway, and we will help you out.
+
+Completing these items does not imply that your changes will be accepted, this depends on whether they are appropriate for the plot package.  If in doubt, and before you start making changes to the plot package, discuss your ideas either by creating an issue in this project, posting on the [racket-users](https://groups.google.com/g/racket-users) list or on the Racket [slack channel](https://racket.slack.com/) (you can sign up for Slack [here](https://racket-slack.herokuapp.com/)) 
+
+Here is the list, the sections below explain each point in more detail:
 
 * Did you explain the reason for your changes?
 * Did you add implementation comments?
@@ -8,7 +14,9 @@ Thanks for submitting a pull request for the Racket plot package.  The following
 * Did you add new parameters to the parameter-group?
 * Did you add unit tests?
 
-The following sections explain each point in more detail and if you have any questions or need help with any of these items, put a question on your pull request and we'll help you.
+
+***
+
 
 ### Did you explain the reason for your changes?
 
