@@ -7,12 +7,12 @@ Here is the list, the sections below explain each point in more detail:
 * Did you explain the reason for your changes?
 * Did you consider both 2D and 3D plots?
 * Did you add implementation comments?
+* Is the code correctly indented?
 * Does the build pass?
 * Have you documented all API changes?
 * Did you add history tags to the documentation changes?
 * Did you add new parameters to the parameter-group?
 * Did you add unit tests?
-
 
 ***
 
@@ -34,6 +34,10 @@ The plot package supports both 2D and 3D plots and some features (for example va
 This is different from documenting the changes in the manual.  The manual explains user level functionality.  For all internal functions, consider adding comments explaining *what* the functions / methods / variables do and *why* are they doing it.
 
 Originally the plot package was the work of a single person who was intimately familiar with it.  The plot package is now maintained by people who don't have a complete understanding of the code base and receives contributions from people who know even less about this code base. We attempt to mitigate this by introducing developer comments explaining the internals, having an automated build and a test suite.
+
+### Is the code correctly indented?
+
+Make sure the code has a neat layout and is properly indented.  For guidance, check out the [Textual Matters](https://docs.racket-lang.org/style/Textual_Matters.html) section of the Racket [Style Guide](https://docs.racket-lang.org/style/index.html)
 
 ### Does the build pass?
 
