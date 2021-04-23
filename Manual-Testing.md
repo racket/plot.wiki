@@ -10,3 +10,4 @@ Most tests for the plot package will run automatically, both as part of Github A
 Run Log:
 
 * Run successfully with version 8.1.0.2--2021-04-20(cc0b1ba/a) [cs] on 22 Apr 2021.
+* Run successfully with pre-release version 8.0.900 [cs] on 23 Apr 2021.
